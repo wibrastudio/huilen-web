@@ -381,6 +381,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
   .liq__media{min-height:0;aspect-ratio:4/4.4}
   .npk{grid-template-columns:repeat(3,1fr)}
   .use div{grid-template-columns:100px 1fr}
+  .use div:last-child{border-bottom:0} /* sin la línea debajo de "Aplicación" */
   .form__row{grid-template-columns:1fr}
   .form__foot .btn{width:100%}
   .mix__track{height:280vh}
