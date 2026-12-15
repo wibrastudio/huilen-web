@@ -430,7 +430,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 
 /* ============ mapa de distribuidores ============ */
 .where{background:var(--mist);display:flex;align-items:center}
-.where__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:center;width:100%}
+.where__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:end;width:100%} /* el mapa y su referencia terminan donde terminan las tarjetas */
 .where__lead{font-size:clamp(18px,1.4vw,20px);color:#3E413C;margin:16px 0 24px;max-width:30em}
 .where__list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .where__list a{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"dot name" "dot city" "dot ig";column-gap:14px;padding:12px 16px;border-radius:var(--r-m);background:var(--paper);border:1px solid var(--line);color:var(--ink);text-decoration:none;height:100%;transition:transform var(--m-out) var(--ease),border-color var(--m-out) var(--ease),box-shadow var(--m-out) var(--ease)}
