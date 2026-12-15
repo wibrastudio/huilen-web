@@ -383,6 +383,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
   .form__row{grid-template-columns:1fr}
   .form__foot .btn{width:100%}
   .mix__track{height:280vh}
+  .mix__stage{align-items:flex-start;padding-top:56px} /* más aire entre la sección gris y "Sustrato Huilen" */
   .mix__grid{grid-template-columns:1fr 104px}
   .mix__list{margin-top:18px}
   .mix__list li{padding:7px 0;gap:12px}
