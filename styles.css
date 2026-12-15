@@ -150,6 +150,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 .mix__list{margin-top:30px;display:grid;gap:4px;counter-reset:mx}
 .mix__list li{display:flex;gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line);transition:color 200ms var(--ease)}
 .mix__list li:last-child{border-bottom:1px solid var(--line)}
+.mix__list li:first-child{border-top:0} /* sin la línea debajo de "primer riego" */
 .mix__sw{width:34px;height:34px;border-radius:10px;flex:none;background:var(--sw);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);transform:scale(var(--s,1));transition:transform 260ms var(--ease-enter)}
 .mix__list b{font-family:var(--font-d);font-weight:800;font-size:19px;display:block;line-height:1.2}
 .mix__list li div span{font-size:15px;color:var(--muted)}
@@ -259,7 +260,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 .pillars{display:grid;gap:0}
 .pillars li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .pillars li:last-child{border-bottom:1px solid var(--line)}
-@media (min-width:961px){.pillars li:first-child{border-top:0}} /* en escritorio sin la línea de arriba de "100% orgánico" */
+@media (min-width:961px){.pillars li:first-child{border-top:0}.pillars li:last-child{border-bottom:0}} /* en escritorio sin las líneas de arriba y de abajo de la lista */
 .pillars__ic{grid-row:span 2;width:48px;height:48px;border-radius:14px;background:#EAF6E6;display:grid;place-items:center}
 .pillars__ic svg{width:24px;height:24px;fill:none;stroke:var(--green-ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .pillars b{font-family:var(--font-d);font-weight:800;font-size:19px}
