@@ -454,11 +454,10 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 .pin text{font-family:var(--font-d);font-weight:800;font-size:13px;fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--mist);stroke-width:4px;stroke-linejoin:round;opacity:0;transition:opacity var(--m-out) var(--ease)}
 .pin.is-on .pin__ring{opacity:.45;transform:scale(1.35);transition-duration:var(--m-in)}
 .pin.is-on text{opacity:1;transition-duration:var(--m-in)}
-.pin--home circle{fill:var(--char);stroke:#fff;stroke-width:2}
-.pin--home path{fill:none;stroke:var(--leaf);stroke-width:1.8;stroke-linecap:round}
+.pin--home circle{fill:#111;stroke:#fff;stroke-width:2}
 .where__key{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin-top:14px;font-size:14px;color:var(--muted)}
 .where__key-dot{width:11px;height:11px;border-radius:50%;background:var(--green-ink);border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
-.where__key-home{width:18px;height:18px;border-radius:50%;background:var(--char);color:var(--leaf);font:800 10px/18px var(--font-d);text-align:center;margin-left:12px}
+.where__key-home{width:22px;height:22px;border-radius:50%;background:#111 url(img/mark-light.png) center/11px auto no-repeat;margin-left:12px;flex:none}
 @media (max-width:960px){
   .where__grid{grid-template-columns:1fr}
   .where__grid{gap:0}
