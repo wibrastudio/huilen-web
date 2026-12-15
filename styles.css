@@ -384,7 +384,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
   .form__foot .btn{width:100%}
   .mix__track{height:280vh}
   .mix{padding-top:32px} /* aire contra la sección gris de arriba */
-  .mix__stage{align-items:flex-start;padding-top:24px}
+  .mix__stage{align-items:flex-start;padding-top:24px;padding-bottom:28px;height:auto} /* solo lo que ocupa: sin hueco antes de Productos */
   .mix__grid{grid-template-columns:1fr 104px;grid-template-areas:"eb eb" "h2 h2" "list jar";column-gap:16px;row-gap:0} /* el título a todo el ancho: la lista entra entera */
   .mix__copy{display:contents}
   .mix__copy .eyebrow{grid-area:eb}

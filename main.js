@@ -83,7 +83,7 @@
     const update = () => {
       ticking = false;
       const rect = track.getBoundingClientRect();
-      const span = track.offsetHeight - (innerHeight - parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')));
+      const span = track.offsetHeight - $('.mix__stage', mix).offsetHeight; // alto real del bloque fijo (en celular es más bajo que la pantalla)
       const p = clamp((-rect.top + innerHeight * .15) / Math.max(1, span));
       let now = -1;
       layers.forEach((l, k) => {
@@ -280,7 +280,7 @@
     const frame = () => {
       if (!start || !ready) return;
       const y = scrollY, rect = track.getBoundingClientRect();
-      const span = track.offsetHeight - (innerHeight - parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')));
+      const span = track.offsetHeight - $('.mix__stage', mix).offsetHeight; // alto real del bloque fijo (en celular es más bajo que la pantalla)
       const p = clamp((-rect.top + innerHeight * .15) / Math.max(1, span));
       const m = clamp(y / E), e = ease(m), out = clamp((p - .76) / .09), oe = ease(out);
       const on = y > 2 && out < 1 && rect.bottom > 0;
