@@ -35,7 +35,7 @@
 
   /* ---------- menú móvil ---------- */
   const toggle = $('.nav__toggle'), menu = $('#menu');
-  const setMenu = open => { toggle.setAttribute('aria-expanded', open); toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); menu.hidden = !open; document.body.style.overflow = open ? 'hidden' : ''; };
+  const setMenu = open => { toggle.setAttribute('aria-expanded', open); toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); menu.hidden = !open; document.body.style.overflow = open ? 'hidden' : ''; document.documentElement.classList.toggle('menu-open', open); };
   toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); toggle.focus(); } });
@@ -112,7 +112,7 @@
   }));
 
   /* ---------- nav: sección actual ---------- */
-  const links = $$('.nav__links a');
+  const links = $$('.nav__links a, .menu__links a');
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + (e.target.id === 'distribuidores' ? 'mapa' : e.target.id) ? 'true' : 'false'));
   }), { rootMargin: '-45% 0px -50% 0px' });

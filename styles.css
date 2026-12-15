@@ -91,10 +91,33 @@ button,input,select,textarea{font:inherit;color:inherit}
 .nav__toggle span:first-child{top:17px}.nav__toggle span:last-child{top:25px}
 .nav__toggle[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
 .nav__toggle[aria-expanded="true"] span:last-child{transform:translateY(-4px) rotate(-45deg)}
-.menu{position:fixed;inset:var(--nav-h) 0 0;background:var(--char);padding:28px var(--gut) 40px;display:flex;flex-direction:column;gap:4px;overflow:auto}
+/* menú móvil */
+.menu{position:fixed;inset:var(--nav-h) 0 0;background:var(--char);padding:16px var(--gut) max(28px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;gap:32px;overflow-x:hidden;overflow-y:auto;border-top:1px solid rgba(255,255,255,.08);animation:menuIn 260ms var(--ease) both}
 .menu[hidden]{display:none}
-.menu a:not(.btn){font-family:var(--font-d);font-weight:800;font-size:30px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.menu .btn{margin-top:24px}
+.menu::before{content:"";position:fixed;right:-80px;bottom:-50px;width:320px;height:354px;background:url(img/mark-light.png) center/contain no-repeat;opacity:.05;pointer-events:none}
+.menu__links{display:flex;flex-direction:column;position:relative}
+.menu__links a{display:grid;grid-template-columns:34px 1fr 20px;align-items:center;gap:6px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none;font-family:var(--font-d);font-weight:800;font-size:28px;line-height:1.1;animation:menuItem 420ms var(--ease-enter) calc(60ms + var(--i) * 45ms) both}
+.menu__links a:first-child{border-top:0}
+.menu__links a:last-child{border-bottom:0}
+.menu__links small{font:700 12px/1 var(--font-b,inherit);letter-spacing:.08em;color:var(--leaf);align-self:start;padding-top:9px}
+.menu__links a::after{content:"";width:9px;height:9px;border-top:2px solid rgba(255,255,255,.35);border-right:2px solid rgba(255,255,255,.35);transform:rotate(45deg);justify-self:end;transition:transform 200ms var(--ease),border-color 200ms var(--ease)}
+.menu__links a[aria-current="true"] span{color:var(--leaf)}
+.menu__links a[aria-current="true"]::after{border-color:var(--leaf)}
+.menu__links a:active::after{transform:translateX(4px) rotate(45deg)}
+.menu__links a:active span{color:var(--leaf)}
+.menu__foot{display:grid;gap:12px;position:relative;animation:menuItem 420ms var(--ease-enter) calc(60ms + var(--i) * 45ms) both}
+.menu__foot .btn{width:100%;color:#0E2410}
+.menu__social{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.menu__social a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:background-color 200ms var(--ease)}
+.menu__social a:active{background:rgba(255,255,255,.08)}
+.menu__social svg{width:20px;height:20px;fill:none;stroke:var(--leaf);stroke-width:1.7;stroke-linejoin:round}
+.menu__social svg .f{fill:var(--leaf);stroke:none}
+.menu__note{margin:4px 0 0;text-align:center;font-size:13px;color:rgba(255,255,255,.5)}
+@keyframes menuIn{from{opacity:0}to{opacity:1}}
+@keyframes menuItem{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+html.menu-open .wa{opacity:0!important;pointer-events:none!important}
+@media (prefers-reduced-motion:reduce){.menu,.menu__links a,.menu__foot{animation:none}}
+
 
 /* ============ foliage (silueta de la bolsa) ============ */
 .foliage{position:absolute;left:0;right:0;pointer-events:none;line-height:0}
