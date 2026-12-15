@@ -260,7 +260,8 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 .pillars{display:grid;gap:0}
 .pillars li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .pillars li:last-child{border-bottom:1px solid var(--line)}
-@media (min-width:961px){.pillars li:first-child{border-top:0;padding-top:0}.pillars li:last-child{border-bottom:0}} /* en escritorio sin las líneas de arriba y de abajo de la lista */
+.pillars li:first-child{border-top:0}.pillars li:last-child{border-bottom:0} /* sin las líneas de arriba y de abajo de la lista */
+@media (min-width:961px){.pillars li:first-child{padding-top:0}} /* en escritorio arranca a la altura de "Nosotros" */
 .pillars__ic{grid-row:span 2;width:48px;height:48px;border-radius:14px;background:#EAF6E6;display:grid;place-items:center}
 .pillars__ic svg{width:24px;height:24px;fill:none;stroke:var(--green-ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .pillars b{font-family:var(--font-d);font-weight:800;font-size:19px}
@@ -384,7 +385,8 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
   .form__foot .btn{width:100%}
   .mix__track{height:280vh}
   .mix{padding-top:32px} /* aire contra la sección gris de arriba */
-  .mix__stage{align-items:flex-start;padding-top:24px;padding-bottom:28px;height:auto} /* solo lo que ocupa: sin hueco antes de Productos */
+  .mix__stage{align-items:flex-start;padding-top:24px;padding-bottom:0;height:auto} /* solo lo que ocupa: sin hueco antes de Productos */
+  #productos{padding-top:48px}
   .mix__grid{grid-template-columns:1fr 104px;grid-template-areas:"eb eb" "h2 h2" "list jar";column-gap:16px;row-gap:0} /* el título a todo el ancho: la lista entra entera */
   .mix__copy{display:contents}
   .mix__copy .eyebrow{grid-area:eb}
