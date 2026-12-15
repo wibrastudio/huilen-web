@@ -149,7 +149,7 @@ html.enter:not(.enter-done) .hero__h,html.enter:not(.enter-done) .hero [data-in]
 .mix__lead{color:var(--muted);font-size:18px;max-width:30em;margin-top:18px}
 .mix__list{margin-top:30px;display:grid;gap:4px;counter-reset:mx}
 .mix__list li{display:flex;gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line);transition:color 200ms var(--ease)}
-.mix__list li:last-child{border-bottom:1px solid var(--line)}
+.mix__list li:last-child{border-bottom:0} /* sin la línea debajo de "Compost" */
 .mix__list li:first-child{border-top:0} /* sin la línea debajo de "primer riego" */
 .mix__sw{width:34px;height:34px;border-radius:10px;flex:none;background:var(--sw);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);transform:scale(var(--s,1));transition:transform 260ms var(--ease-enter)}
 .mix__list b{font-family:var(--font-d);font-weight:800;font-size:19px;display:block;line-height:1.2}
